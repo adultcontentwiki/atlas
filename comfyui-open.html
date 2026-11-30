@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ComfyUI 本地无限算力、FLUX锁脸与开源视频(Wan2.1/混元)手册 | 星图智库 OpenAIGC Atlas</title>
+<meta name="description" content="零边际成本搭建本地AI影视工作站：RTX 4060Ti~5090显存指南、AutoDL 2元/小时云显卡、PuLID锁脸与Wan2.1/混元视频8大开源GitHub节点直达。">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;600;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="gh-header">
+  <div class="gh-header-inner">
+    <a href="index.html" class="gh-brand"><span class="gh-icon">OA</span><span>星图智库 · OpenAIGC Atlas</span></a>
+    <nav class="gh-nav">
+      <a href="index.html">首页图谱</a>
+      <a href="health-rag.html">两性健康RAG科普</a>
+      <a href="companion-studio.html">虚拟伴侣与情感</a>
+      <a href="video-models.html">12大视频模型</a>
+      <a href="drama-pipeline.html">AI短剧制片</a>
+      <a href="comfyui-open.html" class="active">ComfyUI开源</a>
+      <a href="prompt-wiki.html">运镜提示词</a>
+      <a href="tools-100.html" class="nav-tools">🧭 103款工具图谱</a>
+    </nav>
+  </div>
+</header>
+
+<section class="sub-banner">
+  <div class="sub-banner-inner">
+    <div class="crumb"><a href="index.html">首页</a> / ComfyUI 本地算力与开源视频工作流</div>
+    <h1>💻 ComfyUI 开源算力站、FLUX 锁脸与 Wan2.1 视频节点</h1>
+    <p>把每月数千元的商业平台抽卡费降到几乎为零！本指南整理了 2026 年最稳定的 GPU 硬件阶梯表、云端 4090 租用方案与 8 个必装开源 GitHub 仓库。</p>
+  </div>
+</section>
+
+<main class="main-wrap">
+
+  <div class="doc-box">
+    <h2>🖥️ 一、2026 本地与云端 GPU 显存配置阶梯表</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>配置档位</th><th>显卡型号与显存</th><th>内存与硬盘</th><th>推荐运行模型</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>入门甜品级</strong></td><td>RTX 4060 Ti (16GB)</td><td>32GB RAM + 1TB SSD</td><td>FLUX.1 FP8 锁脸生图、SDXL、LivePortrait、MuseTalk 实时对口型</td></tr>
+          <tr><td><strong>主力工作室</strong></td><td>RTX 4070 Ti Super / 4080</td><td>64GB RAM + 2TB NVMe</td><td>FLUX.1 Dev 满血 + ControlNet、通义万相 Wan2.1 量化版图生视频</td></tr>
+          <tr><td><strong>旗舰无限量产</strong></td><td>RTX 4090 (24GB) / 5090 (32GB)</td><td>128GB RAM + 4TB NVMe</td><td>Wan2.1 14B 720P 首尾帧视频、腾讯混元视频满血版、本地练角色 LoRA</td></tr>
+          <tr><td><strong>零硬件云算力</strong></td><td><a href="https://www.autodl.com" target="_blank" rel="noopener">AutoDL ↗</a> / <a href="https://www.runpod.io" target="_blank" rel="noopener">RunPod ↗</a></td><td>约 ¥2/小时按需计费</td><td>免配显卡！直接选社区预装 ComfyUI + FLUX + Wan2.1 镜像开机即用</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="doc-box blue-left">
+    <h2>🧩 二、8 大核心开源节点 GitHub 仓库直达</h2>
+    <ul>
+      <li><strong>1. <a href="https://github.com/ltdrdata/ComfyUI-Manager" target="_blank" rel="noopener">ComfyUI-Manager ↗</a>：</strong> 插件大管家，导入别人的 JSON 工作流后一键补齐所有缺失节点。</li>
+      <li><strong>2. <a href="https://github.com/kijai/ComfyUI-WanVideoWrapper" target="_blank" rel="noopener">ComfyUI-WanVideoWrapper ↗</a>：</strong> 本地运行阿里 Apache 2.0 免费可商用视频大模型 Wan2.1。</li>
+      <li><strong>3. <a href="https://github.com/cubiq/ComfyUI_IPAdapter_plus" target="_blank" rel="noopener">IPAdapter Plus & PuLID-FLUX ↗</a>：</strong> 1 张正面参考图零样本锁死主角面部，全剧 1,000 个镜头不变脸。</li>
+      <li><strong>4. <a href="https://github.com/ltdrdata/ComfyUI-Impact-Pack" target="_blank" rel="noopener">ComfyUI-Impact-Pack ↗</a>：</strong> FaceDetailer 自动框选远景人脸高清局部重绘。</li>
+      <li><strong>5. <a href="https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite" target="_blank" rel="noopener">VideoHelperSuite (VHS) ↗</a>：</strong> 视频序列帧封装、抽帧与音画对齐合并核心节点。</li>
+      <li><strong>6. <a href="https://github.com/lllyasviel/IC-Light" target="_blank" rel="noopener">IC-Light 物理重打光 ↗</a>：</strong> 人物与电商商品换背景自动计算物理环境反光，彻底消除贴图感。</li>
+      <li><strong>7. <a href="https://github.com/KwaiVGI/LivePortrait" target="_blank" rel="noopener">LivePortrait ↗</a> & <a href="https://github.com/TMElyralab/MuseTalk" target="_blank" rel="noopener">MuseTalk ↗</a>：</strong> 开源微表情驱动与 30fps+ 中文对口型免费双神器。</li>
+      <li><strong>8. <a href="https://github.com/hkchengrex/MMAudio" target="_blank" rel="noopener">MMAudio ↗</a>：</strong> 根据无声 AI 视频画面内容自动合成帧级同步的脚步、雷雨与环境音效。</li>
+    </ul>
+    <p style="margin-bottom:0;">📦 开源权重与工作流下载：<a href="https://civitai.com" target="_blank" rel="noopener">Civitai ↗</a> · <a href="https://www.liblib.art" target="_blank" rel="noopener">哩布哩布 LiblibAI ↗</a> · <a href="https://huggingface.co" target="_blank" rel="noopener">Hugging Face ↗</a> · 姊妹站参考：<a href="https://chengrenbaike.neocities.org/ai-comfyui.html" target="_blank" rel="noopener">AI星球 ComfyUI 节点指南 ↗</a>。</p>
+  </div>
+
+</main>
+
+<footer class="gh-footer">
+  <div class="gh-foot-btm" style="border-top:none;padding-top:0;">
+    <span>© 2026 星图智库 OpenAIGC Atlas · <a href="index.html">返回首页</a> · <a href="https://chengrenbaike.com" target="_blank" rel="noopener" style="color:var(--magenta);font-weight:700;">成人百科 ↗</a> · <a href="https://chengrenbaike.neocities.org/" target="_blank" rel="noopener" style="color:var(--purple);font-weight:700;">AI星球 ↗</a></span>
+    <span><a href="prompt-wiki.html">提示词百科</a> · <a href="tools-100.html">103款工具图谱</a></span>
+  </div>
+</footer>
+</body>
+</html>
